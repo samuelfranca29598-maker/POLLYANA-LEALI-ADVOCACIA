@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollyana Leali Maciel | Advocacia em Frutal - MG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#152A20;
+    --ink-2:#1F3A2B;
+    --parchment:#F1E9D4;
+    --parchment-2:#E7DBBD;
+    --brass:#B8863E;
+    --brass-light:#D8AE6C;
+    --clay:#8C4430;
+    --line: rgba(241,233,212,0.18);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ink);
+    color:var(--parchment);
+    font-family:'Work Sans', sans-serif;
+    font-weight:300;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  .wrap{max-width:920px; margin:0 auto; padding:0 32px;}
+
+  /* ---------- header ---------- */
+  header{
+    padding:28px 0;
+    border-bottom:1px solid var(--line);
+  }
+  header .wrap{display:flex; align-items:center; justify-content:space-between;}
+  .brand-mark{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--brass-light);
+  }
+  .brand-mark span{color:var(--parchment-2);}
+  nav a{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    text-decoration:none;
+    color:var(--parchment-2);
+    margin-left:28px;
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+    transition:border-color .2s ease, color .2s ease;
+  }
+  nav a:hover{border-color:var(--brass); color:var(--parchment);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:100px 0 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1fr 220px;
+    gap:48px;
+    align-items:center;
+  }
+  .eyebrow{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:var(--brass-light);
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:26px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:34px; height:1px;
+    background:var(--brass);
+    display:inline-block;
+  }
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(40px, 6vw, 64px);
+    line-height:1.04;
+    letter-spacing:-0.01em;
+    color:var(--parchment);
+  }
+  h1 em{
+    font-style:italic;
+    font-weight:300;
+    color:var(--brass-light);
+  }
+  .hero-sub{
+    margin-top:22px;
+    max-width:480px;
+    font-size:17px;
+    color:var(--parchment-2);
+    font-weight:300;
+  }
+  .hero-cta{
+    margin-top:34px;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:14px 22px;
+    border-radius:2px;
+    transition:transform .15s ease, background .2s ease, border-color .2s ease;
+  }
+  .btn-primary{
+    background:var(--brass);
+    color:var(--ink);
+    border:1px solid var(--brass);
+  }
+  .btn-primary:hover{background:var(--brass-light); transform:translateY(-1px);}
+  .btn-ghost{
+    color:var(--parchment);
+    border:1px solid var(--line);
+  }
+  .btn-ghost:hover{border-color:var(--brass);}
+
+  /* stamp / signature element */
+  .stamp{
+    width:190px; height:190px;
+    position:relative;
+    justify-self:center;
+    transform:rotate(-8deg);
+  }
+  .stamp svg{width:100%; height:100%;}
+  .stamp-ring{fill:none; stroke:var(--brass); stroke-width:1.4;}
+  .stamp-ring-inner{fill:none; stroke:var(--brass); stroke-width:0.7; opacity:0.6;}
+  .stamp-text{
+    font-family:'Space Mono', monospace;
+    font-size:8.6px;
+    letter-spacing:2.6px;
+    fill:var(--brass-light);
+  }
+  .stamp-initials{
+    font-family:'Fraunces', serif;
+    font-size:44px;
+    font-weight:500;
+    fill:var(--parchment);
+  }
+  .stamp-star{fill:var(--brass);}
+
+  /* ---------- section shared ---------- */
+  section{padding:78px 0;}
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    margin-bottom:44px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  .section-num{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    color:var(--brass-light);
+    letter-spacing:0.1em;
+  }
+  h2{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:30px;
+    color:var(--parchment);
+  }
+
+  /* ---------- compromisso ---------- */
+  .compromisso{background:var(--ink-2);}
+  .compromisso-grid{
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    gap:60px;
+    align-items:start;
+  }
+  .compromisso p{
+    font-size:16px;
+    color:var(--parchment-2);
+    margin-bottom:16px;
+    max-width:46ch;
+  }
+  .pillars{display:flex; flex-direction:column; gap:26px;}
+  .pillar{border-left:1px solid var(--brass); padding-left:20px;}
+  .pillar h3{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:18px;
+    margin-bottom:6px;
+    color:var(--brass-light);
+  }
+  .pillar p{font-size:14px; color:var(--parchment-2); max-width:38ch; margin:0;}
+
+  /* ---------- avaliacoes ---------- */
+  .rating-line{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:40px;
+    font-family:'Space Mono', monospace;
+    font-size:13px;
+    color:var(--parchment-2);
+  }
+  .stars{color:var(--brass); letter-spacing:2px; font-size:16px;}
+  .cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:26px;
+  }
+  .card{
+    background:var(--parchment);
+    color:var(--ink);
+    border-radius:2px;
+    padding:30px 28px;
+    position:relative;
+    box-shadow:0 14px 30px rgba(0,0,0,0.28);
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    top:-9px; left:26px;
+    width:18px; height:18px;
+    border-radius:50%;
+    background:var(--clay);
+    box-shadow:0 3px 6px rgba(0,0,0,0.35);
+  }
+  .card .quote{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:17px;
+    line-height:1.55;
+    color:var(--ink-2);
+    margin-bottom:20px;
+  }
+  .card .author{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-family:'Space Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:var(--clay);
+    border-top:1px solid rgba(21,42,32,0.15);
+    padding-top:14px;
+  }
+
+  /* ---------- contato / plaque ---------- */
+  .contato{background:var(--ink-2);}
+  .plaque{
+    background:var(--ink);
+    border:1px solid var(--line);
+    padding:44px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+  .plaque-block h4{
+    font-family:'Space Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--brass-light);
+    margin-bottom:10px;
+  }
+  .plaque-block p, .plaque-block a{
+    font-size:16px;
+    color:var(--parchment);
+    text-decoration:none;
+    font-weight:300;
+  }
+  .plaque-block a:hover{color:var(--brass-light);}
+  .plaque-block .status{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    color:var(--parchment-2);
+  }
+  .dot{width:7px; height:7px; border-radius:50%; background:#7FAE84; display:inline-block;}
+
+  footer{
+    padding:34px 0 50px;
+    border-top:1px solid var(--line);
+  }
+  footer .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  footer p{
+    font-family:'Space Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.05em;
+    color:var(--parchment-2);
+    opacity:0.7;
+  }
+
+  @media (max-width: 760px){
+    .hero .wrap{grid-template-columns:1fr; text-align:left;}
+    .stamp{justify-self:start; margin-top:10px;}
+    .compromisso-grid, .cards, .plaque{grid-template-columns:1fr;}
+    nav{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand-mark">Pollyana Leali Maciel <span>&mdash; Advocacia</span></div>
+    <nav>
+      <a href="#compromisso">Compromisso</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Advogada &middot; Frutal, MG</div>
+      <h1>Assessoria jurídica<br><em>de perto, e a sério.</em></h1>
+      <p class="hero-sub">A Dra. Pollyana Leali Maciel atende em Frutal com atenção próxima e cuidado com cada caso, tratando cada cliente e cada família com a dedicação que o momento pede.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:+5534999778320">Ligar agora</a>
+        <a class="btn btn-ghost" href="#contato">Ver endereço</a>
+      </div>
+    </div>
+    <div class="stamp" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle class="stamp-ring" cx="100" cy="100" r="92"/>
+        <circle class="stamp-ring-inner" cx="100" cy="100" r="80"/>
+        <path id="curveTop" d="M 30 100 A 70 70 0 0 1 170 100" fill="none"/>
+        <path id="curveBottom" d="M 170 108 A 70 70 0 0 1 30 108" fill="none"/>
+        <text class="stamp-text">
+          <textPath href="#curveTop" startOffset="50%" text-anchor="middle">POLLYANA LEALI MACIEL</textPath>
+        </text>
+        <text class="stamp-text">
+          <textPath href="#curveBottom" startOffset="50%" text-anchor="middle">FRUTAL &middot; MINAS GERAIS</textPath>
+        </text>
+        <text class="stamp-initials" x="100" y="118" text-anchor="middle">PLM</text>
+        <circle class="stamp-star" cx="100" cy="70" r="2.4"/>
+        <circle class="stamp-star" cx="100" cy="140" r="2.4"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="compromisso" id="compromisso">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Compromisso</h2>
+      <span class="section-num">01</span>
+    </div>
+    <div class="compromisso-grid">
+      <div>
+        <p>Quem procura um advogado geralmente está passando por um momento delicado. Por isso, o atendimento aqui começa pela escuta: entender a situação da pessoa, da família, antes de pensar em qualquer estratégia.</p>
+        <p>É esse cuidado, relatado pelos próprios clientes, que orienta o trabalho da Dra. Pollyana em Frutal &mdash; presença, atenção e respeito em cada etapa do processo.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <h3>Atendimento próximo</h3>
+          <p>Explicações claras e disponibilidade para tirar dúvidas durante todo o acompanhamento.</p>
+        </div>
+        <div class="pillar">
+          <h3>Cuidado com a família</h3>
+          <p>Sensibilidade para lidar com questões que envolvem vínculos familiares e pessoais.</p>
+        </div>
+        <div class="pillar">
+          <h3>Base em Frutal</h3>
+          <p>Escritório na Av. Cel. Delfino Nunes, no Centro, com fácil acesso para a cidade e região.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Avaliações</h2>
+      <span class="section-num">02</span>
+    </div>
+    <div class="rating-line">
+      <span class="stars">★★★★★</span>
+      <span>5,0 de média &middot; 2 avaliações no Google</span>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <p class="quote">"Muito bem recebida, uma ótima profissional educada, simpática e muito atenciosa com tudo que faz. Está de parabéns."</p>
+        <div class="author"><span>Gleicy Ramos</span><span>Google</span></div>
+      </div>
+      <div class="card">
+        <p class="quote">"Passando pra agradecer pela atenção com a minha família. Além de ser uma ótima pessoa, você também é uma ótima profissional. Super recomendo o seu trabalho."</p>
+        <div class="author"><span>Pamella Oliveira</span><span>Google</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Contato</h2>
+      <span class="section-num">03</span>
+    </div>
+    <div class="plaque">
+      <div class="plaque-block">
+        <h4>Endereço</h4>
+        <p>Av. Cel. Delfino Nunes, 1111<br>Centro, Frutal - MG<br>38200-050</p>
+        <br>
+        <h4>Telefone</h4>
+        <p><a href="tel:+5534999778320">(34) 99977-8320</a></p>
+      </div>
+      <div class="plaque-block">
+        <h4>Horário</h4>
+        <p class="status"><span class="dot"></span> Aberto 24 horas</p>
+        <br>
+        <h4>Localização</h4>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Pollyana+Leali+Maciel+Advogado+Frutal+MG" target="_blank" rel="noopener">Ver no Google Maps ↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Pollyana Leali Maciel &mdash; Advocacia &middot; Frutal, MG</p>
+    <p>Informações de contato conforme cadastro no Google Maps</p>
+  </div>
+</footer>
+
+</body>
+</html>
